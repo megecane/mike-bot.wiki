@@ -1,5 +1,5 @@
 # Mike Bot Wiki!
 
-Comandi `<a href="https://github.com/megecane/mike-bot/wiki/commandi>Qui</a>` 👍 
+Comandi https://github.com/megecane/mike-bot/wiki/comandi 👍 
 
 Supporto (Cooming Soon 🥇 )
