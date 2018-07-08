@@ -1,1 +1,1 @@
-Scrivete richieste di supporto [qui](https://space-street.forumcommunity.net/)
+Scrivete richieste di supporto [qui](https://spce-street.forumcommunity.net/)
