@@ -2,4 +2,4 @@
 
 [Comandi](https://github.com/megecane/mike-bot/wiki/Comandi) 👍 
 
-Supporto (Cooming Soon 🥇 )
+(New!) Supporto [qui](https://github.com/megecane/mike-bot/wiki/Supporto)
